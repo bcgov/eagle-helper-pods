@@ -15,7 +15,7 @@
 
 `docker-images/metabase` is the build source of BuildConfig `metabase-epic` in `6cdc9e-tools`. The Helm chart is in git history at `d2b6187^:helm/metabase`. To change the image, unarchive this repo or move the folder and repoint the BuildConfig.
 
-The Metabase Helm releases were uninstalled in dev, test and prod, so no Metabase workload runs in any of them (measured 2026-12-08). Build status of `metabase-epic` (measured 2026-12-08): the newest build is dated `2026-01-12`. The Dockerfile is dated `2026-09-06` and has not been test-built.
+The Metabase Helm releases were uninstalled in dev, test and prod, so no Metabase workload runs in any of them (measured 2026-12-08). The Dockerfile content last changed on `2026-01-12` (commit 2ae1efe), and the newest build of `metabase-epic` completed the same day, after that change (measured 2026-12-08). No build has run since the file was restored.
 
 ## Older tooling
 
