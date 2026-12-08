@@ -1,14 +1,21 @@
 # eagle-helper-pods
 
-`eagle-helper-pods` holds deployment helpers for the EAO EPIC application suite on OpenShift.
+`eagle-helper-pods` is read-only, and its live parts have moved to other repositories.
 
-## Live parts
+## Where things moved
 
-| Path | Purpose |
+| Path | New home |
 |---|---|
-| `helm/clamav` | Helm chart for the ClamAV virus scanner. |
-| `openshift/secret-sync` | RBAC for the Azure job that writes secrets into the OpenShift namespaces. See its README. |
-| `openshift/templates/network-security-policies` | Network policy template. |
+| `helm/clamav` | https://github.com/bcgov/eagle-api/tree/develop/helm/clamav |
+| `openshift/secret-sync` | https://github.com/digitalspace/eagle-demi/tree/main/openshift/secret-sync |
+| `openshift/templates/network-security-policies` | https://github.com/bcgov/eagle-api/tree/develop/openshift/templates/network-security-policies |
+| `openshift/templates/certbot` | not moved, nothing certbot runs (measured 2026-12-08) |
+
+## Metabase image build
+
+`docker-images/metabase` is the build source of BuildConfig `metabase-epic` in `6cdc9e-tools`. The Helm chart is in git history at `d2b6187^:helm/metabase`. To change the image, unarchive this repo or move the folder and repoint the BuildConfig.
+
+The Metabase Helm releases were uninstalled in dev, test and prod, so no Metabase workload runs in any of them (measured 2026-12-08). The Dockerfile content last changed on `2026-01-12` (commit 2ae1efe), and the newest build of `metabase-epic` completed the same day, after that change (measured 2026-12-08). No build has run since the file was restored.
 
 ## Older tooling
 
