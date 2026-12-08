@@ -23,4 +23,4 @@ These parts have no live objects in dev, test or prod (measured 2026-10-20).
 
 ## Related projects
 
-The other EPIC repositories are listed on the [eagle-dev-guides wiki](https://github.com/bcgov/eagle-dev-guides/wiki).
+The other EPIC repositories are listed under Repositories on the home page of the [docs site](https://docs-prod-fghdb3gjf6cehmdk.a01.azurefd.net) (IDIR sign-in required).
